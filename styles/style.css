@@ -1,0 +1,344 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Tahoma, Verdana, sans-serif;
+    font-size: 15px;
+    color: #333;
+    background: #f0f0f0;
+}
+
+a {
+    color: #d35400;
+}
+
+.ust-bant {
+    background: #fff;
+    border-bottom: 4px solid #d35400;
+    padding: 12px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.site-adi {
+    font-size: 24px;
+    font-weight: bold;
+    color: #222;
+    text-decoration: none;
+}
+
+.site-adi:hover {
+    color: #d35400;
+}
+
+.ust-linkler a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 5px;
+}
+
+.ust-linkler a:hover {
+    color: #d35400;
+}
+
+.orta-icerik {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 25px 30px;
+}
+
+.tanitim {
+    background: #fff;
+    border-left: 6px solid #d35400;
+    padding: 20px 25px;
+    margin-bottom: 25px;
+}
+
+.tanitim h1 {
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.tanitim p {
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.turuncu-btn {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #d35400;
+    color: #fff;
+    text-decoration: none;
+    border: 2px solid #a04000;
+}
+
+.turuncu-btn:hover {
+    background: #a04000;
+}
+
+.bolum-baslik {
+    font-size: 20px;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #d35400;
+    display: inline-block;
+}
+
+.urun-satir {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border: 1px solid #bbb;
+    margin-bottom: 12px;
+    padding: 12px;
+    gap: 15px;
+}
+
+.urun-satir img {
+    width: 110px;
+    height: 90px;
+    object-fit: cover;
+    border: 1px solid #999;
+}
+
+.urun-satir .urun-adi {
+    flex: 1;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.urun-satir .urun-fiyat {
+    width: 90px;
+    font-weight: bold;
+    color: #d35400;
+    font-size: 16px;
+}
+
+.kucuk-btn {
+    padding: 8px 14px;
+    background: #333;
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.kucuk-btn:hover {
+    background: #d35400;
+}
+
+.sayfa-baslik {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.urun-detay {
+    display: flex;
+    flex-wrap: wrap-reverse;
+    gap: 25px;
+    background: #fff;
+    border: 1px solid #bbb;
+    padding: 25px;
+}
+
+.bilgi {
+    flex: 1;
+    min-width: 240px;
+}
+
+.bilgi h2 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.fiyat {
+    font-size: 22px;
+    color: #d35400;
+    font-weight: bold;
+    margin: 10px 0 15px;
+}
+
+.aciklama {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.ekle-btn {
+    padding: 12px 20px;
+    background: #d35400;
+    color: #fff;
+    border: 2px solid #a04000;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.ekle-btn:hover {
+    background: #a04000;
+}
+
+.resim {
+    flex: 0 0 320px;
+}
+
+.resim img {
+    width: 100%;
+    max-width: 320px;
+    border: 1px solid #999;
+}
+
+.sepet-tablo {
+    width: 100%;
+    background: #fff;
+    border-collapse: collapse;
+    border: 1px solid #bbb;
+}
+
+.sepet-tablo th,
+.sepet-tablo td {
+    border: 1px solid #bbb;
+    padding: 12px;
+    text-align: left;
+}
+
+.sepet-tablo th {
+    background: #ddd;
+}
+
+.sepet-tablo img {
+    width: 70px;
+    height: 60px;
+    object-fit: cover;
+}
+
+.sepet-ozet {
+    background: #fff;
+    border: 1px solid #bbb;
+    padding: 15px 20px;
+    margin-top: 15px;
+}
+
+.sepet-ozet p {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.sepet-butonlar {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.adet-hucre {
+    white-space: nowrap;
+}
+
+.adet-btn {
+    width: 28px;
+    height: 28px;
+    background: #ddd;
+    border: 1px solid #999;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.adet-btn:hover {
+    background: #ccc;
+}
+
+.urun-sil-btn {
+    padding: 6px 12px;
+    background: #922b21;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.urun-sil-btn:hover {
+    background: #641e16;
+}
+
+.satin-al-btn {
+    padding: 10px 20px;
+    background: #27ae60;
+    color: #fff;
+    border: 2px solid #1e8449;
+    cursor: pointer;
+    display: none;
+}
+
+.satin-al-btn:hover {
+    background: #1e8449;
+}
+
+.sil-btn {
+    padding: 9px 16px;
+    background: #922b21;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.sil-btn:hover {
+    background: #641e16;
+}
+
+.form-kutusu {
+    background: #fff;
+    border: 1px solid #bbb;
+    padding: 20px;
+    max-width: 480px;
+}
+
+.form-kutusu label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+.form-kutusu input,
+.form-kutusu textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid #999;
+}
+
+.form-kutusu button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #d35400;
+    color: #fff;
+    border: 2px solid #a04000;
+    cursor: pointer;
+}
+
+.alt-bolum {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+}
+
+.bos-sepet {
+    background: #fff;
+    border: 1px solid #bbb;
+    padding: 30px;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .urun-satir {
+        flex-wrap: wrap;
+    }
+
+    .urun-detay {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sepet | Furkan Elektronik</title>
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+
+    <header class="ust-bant">
+        <a href="../index.html" class="site-adi">Furkan Elektronik</a>
+        <div class="ust-linkler">
+            <a href="../index.html">Ana Sayfa</a> |
+            <a href="urunler.html">Ürünler</a> |
+            <a href="sepet.html">Sepet</a> |
+            <a href="iletisim.html">İletişim</a>
+        </div>
+    </header>
+
+    <main class="orta-icerik">
+        <h1 class="sayfa-baslik">Alışveriş Sepeti</h1>
+
+        <table class="sepet-tablo">
+            <thead>
+                <tr>
+                    <th>Resim</th>
+                    <th>Ürün</th>
+                    <th>Birim Fiyat</th>
+                    <th>Adet</th>
+                    <th>Toplam</th>
+                    <th>İşlem</th>
+                </tr>
+            </thead>
+            <tbody id="sepet-liste">
+                <tr><td colspan="6">Sepetiniz bos.</td></tr>
+            </tbody>
+        </table>
+
+        <div class="sepet-ozet">
+            <p>Genel Toplam: <strong id="toplam">0 TL</strong></p>
+            <div class="sepet-butonlar">
+                <button type="button" id="satin-al-btn" class="satin-al-btn" onclick="satinAl()">Satın Al</button>
+                <button type="button" class="sil-btn" onclick="sepetiTemizle()">Sepeti Temizle</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="alt-bolum">
+        <p>Furkan Elektronik - Web Programlama Dersi 2026</p>
+    </footer>
+
+    <script src="../scripts/script.js"></script>
+</body>
+</html>
